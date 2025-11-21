@@ -1,0 +1,86 @@
+{
+  "data": [
+    {
+      "invoiceNo": "SAMPLE001",
+      "branch": "HQ LAGUNA",
+      "salesPerson": "John Doe",
+      "salesPersonEmail": "john.doe@example.com",
+      "submittedOn": "2024-11-20 10:00:00.000",
+      "totalSales": 3500,
+      "branchCommission": 750,
+      "salesCommission": 0,
+      "customer": "Jane Smith",
+      "phone": "123456789",
+      "phonePrefix": "+60",
+      "address": "123 Main Street",
+      "address2": "Apartment 4B",
+      "zipCode": "12345",
+      "city": "Sample City",
+      "state": "Sample State",
+      "serviceRecipients": ["Recipient 1"],
+      "remarks": "Sample remarks",
+      "salesItems": [
+        {
+          "item": "AL RIDZUAN",
+          "remarks": "",
+          "quantity": 1,
+          "price": 3500,
+          "serviceRecipients": ["Recipient 1"],
+          "serviceRecipientsSubamounts": [3500]
+        }
+      ],
+      "paymentItems": [
+        {
+          "amount": 3500,
+          "paymentMethod": "Online transfer",
+          "paymentStatus": "FULL PAYMENT",
+          "datePaid": "2024-11-20 00:00:00.000",
+          "serviceRecipient": "Recipient 1",
+          "package": "AL RIDZUAN",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "invoiceNo": "SAMPLE002",
+      "branch": "JITRA",
+      "salesPerson": "Alice Brown",
+      "salesPersonEmail": "alice.brown@example.com",
+      "submittedOn": "2024-11-21 11:30:00.000",
+      "totalSales": 4000,
+      "branchCommission": 950,
+      "salesCommission": 0,
+      "customer": "Bob Johnson",
+      "phone": "987654321",
+      "phonePrefix": "+60",
+      "address": "456 Oak Avenue",
+      "address2": "",
+      "zipCode": "54321",
+      "city": "Another City",
+      "state": "Another State",
+      "serviceRecipients": ["Recipient 2"],
+      "remarks": "",
+      "salesItems": [
+        {
+          "item": "AL MALIK",
+          "remarks": "",
+          "quantity": 1,
+          "price": 4000,
+          "serviceRecipients": ["Recipient 2"],
+          "serviceRecipientsSubamounts": [4000]
+        }
+      ],
+      "paymentItems": [
+        {
+          "amount": 4000,
+          "paymentMethod": "Cash",
+          "paymentStatus": "FULL PAYMENT",
+          "datePaid": "2024-11-21 00:00:00.000",
+          "serviceRecipient": "Recipient 2",
+          "package": "AL MALIK",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+} 

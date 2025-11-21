@@ -1,0 +1,119 @@
+[
+  {
+    "invoiceNo": "INV-12345",
+    "branch": "branch-001",
+    "salesPerson": "John Doe",
+    "salesPersonEmail": "john@example.com",
+    "customer": "Customer Name",
+    "phone": "123456789",
+    "submittedOn": "2023-05-01T14:30:00Z",
+    "totalSales": 1500.00,
+    "branchCommission": 150.00,
+    "salesCommission": 75.00,
+    "status": "active",
+    "salesItems": [
+      {
+        "item": "Product A",
+        "price": 500.00,
+        "quantity": 2,
+        "remarks": ""
+      },
+      {
+        "item": "Service B",
+        "price": 500.00,
+        "quantity": 1,
+        "remarks": ""
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-12346",
+    "branch": "branch-002",
+    "salesPerson": "Jane Smith",
+    "salesPersonEmail": "jane@example.com",
+    "customer": "Another Customer",
+    "phone": "987654321",
+    "submittedOn": "2023-05-02T10:15:00Z",
+    "totalSales": 2000.00,
+    "branchCommission": 200.00,
+    "salesCommission": 100.00,
+    "status": "active",
+    "salesItems": [
+      {
+        "item": "Product C",
+        "price": 1000.00,
+        "quantity": 1,
+        "remarks": "Special order"
+      },
+      {
+        "item": "Service D",
+        "price": 1000.00,
+        "quantity": 1,
+        "remarks": "Premium package"
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-12347",
+    "branch": "branch-001",
+    "salesPerson": "John Doe",
+    "salesPersonEmail": "john@example.com",
+    "customer": "Third Customer",
+    "phone": "555666777",
+    "submittedOn": "2023-05-03T16:45:00Z",
+    "totalSales": 3000.00,
+    "branchCommission": 300.00,
+    "salesCommission": 150.00,
+    "status": "active",
+    "salesItems": [
+      {
+        "item": "Product E",
+        "price": 1500.00,
+        "quantity": 2,
+        "remarks": "Bulk purchase"
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-12348",
+    "branch": "branch-003",
+    "salesPerson": "Alex Johnson",
+    "salesPersonEmail": "alex@example.com",
+    "customer": "Fourth Customer",
+    "phone": "111222333",
+    "submittedOn": "2023-05-04T09:30:00Z",
+    "totalSales": 1200.00,
+    "branchCommission": 120.00,
+    "salesCommission": 60.00,
+    "status": "active",
+    "salesItems": [
+      {
+        "item": "Product F",
+        "price": 600.00,
+        "quantity": 2,
+        "remarks": ""
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-12349",
+    "branch": "branch-002",
+    "salesPerson": "Jane Smith",
+    "salesPersonEmail": "jane@example.com",
+    "customer": "Fifth Customer",
+    "phone": "444555666",
+    "submittedOn": "2023-05-05T13:20:00Z",
+    "totalSales": 2500.00,
+    "branchCommission": 250.00,
+    "salesCommission": 125.00,
+    "status": "active",
+    "salesItems": [
+      {
+        "item": "Product G",
+        "price": 1250.00,
+        "quantity": 2,
+        "remarks": "Promotional offer"
+      }
+    ]
+  }
+]
